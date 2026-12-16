@@ -1,5 +1,7 @@
 # FixerMac
 
+[![CI](https://github.com/S3RGI09/FixerMac/actions/workflows/ci.yml/badge.svg)](https://github.com/S3RGI09/FixerMac/actions/workflows/ci.yml)
+
 **A Bash-based macOS diagnostic and maintenance utility.**
 
 FixerMac checks selected macOS system components, reports findings and offers a small set of interactive repair operations. It is designed as a hands-on troubleshooting script, not as a replacement for Apple's built-in recovery and diagnostic tools.
@@ -82,3 +84,10 @@ Bug reports and carefully tested improvements are welcome. Include the macOS ver
 ## License
 
 GPL-3.0. See [LICENSE](LICENSE).
+
+
+## Project resources
+
+- [Changelog](CHANGELOG.md)
+- [Contributing guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
