@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Generated diagnostics
+report.md
+*.log
+
+# Editor files
+.vscode/
+.idea/
